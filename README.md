@@ -1,5 +1,26 @@
 # FlightSeatMap MCP
 
+## Free window and aisle lookup
+
+This fork adds an account-free travel assistant. Ask **“On a Ryanair 737-800, is 18C an aisle?”**
+or give your flight number and date for a link to the public chart. The offline Ryanair lookup
+covers the 189-seat 737-800, 197-seat MAX 8-200 and 180-seat Lauda A320. Each result links to
+the cabin diagram. Confirm the aircraft in your booking when using a chart from another date.
+Seat position, availability and the airline's price for selecting a seat are separate.
+
+```sh
+python3 free_lookup/lookup.py --ryanair 738 --seat 18C
+python3 free_lookup/lookup.py --ryanair 7M8 --seat 28
+python3 free_lookup/lookup.py --flight FR2473
+```
+
+For chat clients, run `uv sync --frozen --no-dev --directory free_lookup`, then configure a
+local stdio MCP server with the absolute path to `free_lookup/.venv/bin/python` as its command
+and the absolute path to `free_lookup/server.py` as its only argument. The local connector has
+two tools, `flight_chart` and `ryanair_seats`. Both work without network access.
+
+## Upstream hosted connector
+
 Seat maps, seat ratings, traveller reviews and seat alerts for 117 airlines,
 as a remote MCP server your AI assistant can call.
 
