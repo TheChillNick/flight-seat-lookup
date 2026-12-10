@@ -13,6 +13,7 @@ class LookupTest(unittest.TestCase):
     def test_aircraft_specific_seats(self):
         for code, seat, result in [
             ("738", "1D", "does not exist"), ("738", "33F", "33F — window side"),
+            ("738", "02C", "2C — aisle"),
             ("7M8", "13", "does not exist"), ("320", "13C", "13C — aisle"),
             ("7M8", "27E", "outer seat"), ("7M8", "28F", "does not exist"),
             ("7M8", "28C", "28C — aisle"), ("7M8", "31E", "31E — middle"),

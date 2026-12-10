@@ -53,7 +53,7 @@ def ryanair_lookup(aircraft: str, position: str = "") -> str:
     result = [layout.name]
     position = position.strip().upper()
     if position:
-        parsed = re.fullmatch(r"([1-9][0-9]?)([A-F]?)", position, re.ASCII)
+        parsed = re.fullmatch(r"([0-9]{1,2})([A-F]?)", position, re.ASCII)
         if not parsed:
             raise ValueError("Enter a row or seat, such as 18 or 18C.")
         row, selected = int(parsed[1]), parsed[2]
