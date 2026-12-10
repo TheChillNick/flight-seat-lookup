@@ -1,0 +1,5 @@
+[project]
+name = "free-flight-seat-lookup"
+version = "1.0.0"
+requires-python = ">=3.11"
+dependencies = ["mcp>=1.30,<2"]
