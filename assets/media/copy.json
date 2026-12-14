@@ -1,0 +1,18 @@
+{
+  "id": 19,
+  "name": "flight-seat-lookup",
+  "visibility": "public",
+  "archived": false,
+  "title": "FlightSeatMap",
+  "category": "Travel",
+  "colors": [
+    "#0a1c33",
+    "#eb3635",
+    "#ffae52",
+    "#fff1be"
+  ],
+  "en": "Check whether your seat on the plane is by the window or on the aisle.",
+  "cs": "Mapa sedadel ukazuje, která místa v letadle jsou u okénka a která sousedí s uličkou.",
+  "alt_en": "Through a rounded airplane window, a wing with a red tip tilts above drifting pink clouds as the sun sets.",
+  "alt_cs": "Za oválným okénkem letadla se při západu slunce naklání křídlo s červenou špičkou. Pod ním plynou růžové mraky."
+}

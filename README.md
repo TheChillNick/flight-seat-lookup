@@ -19,6 +19,14 @@ local stdio MCP server with the absolute path to `free_lookup/.venv/bin/python` 
 and the absolute path to `free_lookup/server.py` as its only argument. The local connector has
 two tools, `flight_chart` and `ryanair_seats`. Both work without network access.
 
+<!-- project-media:start -->
+<p align="center">
+  <a href="assets/media/poster.png"><img src="assets/media/preview.webp" width="640" alt="Through a rounded airplane window, a wing with a red tip tilts above drifting pink clouds as the sun sets."></a>
+  <br>
+  <a href="assets/media/loop.mp4">Watch the 6-second loop</a> &nbsp;·&nbsp; <a href="assets/media/fluid.svg">Animated background (SVG)</a> &nbsp;·&nbsp; <a href="assets/media">All media</a>
+</p>
+<!-- project-media:end -->
+
 ## Upstream hosted connector
 
 Seat maps, seat ratings, traveller reviews and seat alerts for 117 airlines,
